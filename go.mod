@@ -2,7 +2,7 @@ module github.com/henrywhitaker3/organizr-envoy-auth-proxy
 
 go 1.26.0
 
-require github.com/henrywhitaker3/windowframe v1.13.8
+require github.com/henrywhitaker3/windowframe/v2 v2.7.7
 
 require (
 	github.com/cenkalti/backoff/v5 v5.0.3 // indirect
